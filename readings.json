@@ -28,7 +28,7 @@
     "Audio": null,
     "skills_focus": "Oral Fluency & Pronunciation",
     "Active": "Yes",
-    "Vocabulary": ""
+    "Vocabulary": null
   },
   {
     "Título": "RA11_2",
@@ -59,7 +59,7 @@
     "Audio": null,
     "skills_focus": "Oral Fluency & Pronunciation",
     "Active": "Yes",
-    "Vocabulary": ""
+    "Vocabulary": null
   },
   {
     "Título": "RA11_3",
@@ -90,7 +90,7 @@
     "Audio": null,
     "skills_focus": "Oral Fluency & Pronunciation",
     "Active": "Yes",
-    "Vocabulary": ""
+    "Vocabulary": null
   },
   {
     "Título": "RA11_4",
@@ -121,7 +121,7 @@
     "Audio": null,
     "skills_focus": "Oral Fluency & Pronunciation",
     "Active": "Yes",
-    "Vocabulary": ""
+    "Vocabulary": null
   },
   {
     "Título": "ra11_5",
@@ -214,7 +214,7 @@
     "Audio": null,
     "skills_focus": "Content & Comprehension",
     "Active": "Yes",
-    "Vocabulary": ""
+    "Vocabulary": null
   },
   {
     "Título": "ra11_8",
@@ -1330,7 +1330,7 @@
     "Audio": null,
     "skills_focus": "Content & Comprehension",
     "Active": "Yes",
-    "Vocabulary": ""
+    "Vocabulary": null
   },
   {
     "Título": "ra21_2",
@@ -1361,7 +1361,7 @@
     "Audio": null,
     "skills_focus": "Content & Comprehension; Oral Fluency & Pronunciation",
     "Active": "Yes",
-    "Vocabulary": ""
+    "Vocabulary": null
   },
   {
     "Título": "ra21_3",
@@ -1392,7 +1392,7 @@
     "Audio": null,
     "skills_focus": "Oral Fluency & Pronunciation",
     "Active": "Yes",
-    "Vocabulary": ""
+    "Vocabulary": null
   },
   {
     "Título": "ra21_4",
@@ -1423,7 +1423,7 @@
     "Audio": null,
     "skills_focus": "Oral Fluency & Pronunciation",
     "Active": "Yes",
-    "Vocabulary": ""
+    "Vocabulary": null
   },
   {
     "Título": "ra21_5",
@@ -1454,7 +1454,7 @@
     "Audio": null,
     "skills_focus": "Oral Fluency & Pronunciation",
     "Active": "Yes",
-    "Vocabulary": ""
+    "Vocabulary": null
   },
   {
     "Título": "ra21_6",
@@ -1485,7 +1485,7 @@
     "Audio": null,
     "skills_focus": "Oral Fluency & Pronunciation",
     "Active": "Yes",
-    "Vocabulary": ""
+    "Vocabulary": null
   },
   {
     "Título": "ra21_11",
@@ -1705,7 +1705,7 @@
     "Vocabulary": "noise (ruido):: a sound, especially an unexpected one | roof (techo):: the top covering of a building | drawer (cajón):: a sliding storage compartment in furniture | scratches (arañazos):: marks made by a sharp object or claws | evasive (evasivo):: difficult to catch or approach"
   },
   {
-    "Título": "ra11_18",
+    "Título": "ra11_19",
     "Level": "A1",
     "Sublevel": "A1.1",
     "Titulo_visible": "Esports in Guatemala",
@@ -1733,7 +1733,7 @@
     "Audio": null,
     "skills_focus": "Content & Comprehension",
     "Active": "Yes",
-    "Vocabulary": ""
+    "Vocabulary": null
   },
   {
     "Título": "ra12_26",
@@ -1764,45 +1764,14 @@
     "Audio": null,
     "skills_focus": "Content & Comprehension",
     "Active": "Yes",
-    "Vocabulary": ""
-  },
-  {
-    "Título": "ra21_12",
-    "Level": "A2",
-    "Sublevel": "A2.1",
-    "Titulo_visible": "Denisse, the hairdresser",
-    "Texto_lectura": "My husband asked why I <strong>was</strong> <strong>wearing</strong> perfume to <strong>go</strong> to the supermarket. I <strong>told</strong> him I <strong>wasn't</strong> <strong>going</strong> shopping. I <strong>was</strong> <strong>going</strong> to a funeral. He looked confused, so I explained: my hairdresser, Denise, died. He smiled a little. \"But you <mark class=\"extra\">barely</mark> <strong>knew</strong> her.\" I didn't argue. I couldn't explain why I cried more for her than for people I <strong>knew</strong> all my life.\r\n\r\nHer small salon <strong>was</strong> next to a pharmacy and a pizza shop. I <strong>went</strong> there every six weeks for nine years. She remembered how I liked my coffee, and she always asked about the things I <strong>told</strong> her last time.\r\n\r\nOne day, I <strong>told</strong> her I wanted to <strong>go</strong> back to university. I stopped studying at twenty-one because I <strong>was</strong> pregnant. My husband <strong>thought</strong> the idea <strong>was</strong> not practical, and my mother <strong>said</strong> I should <strong>be</strong> happy with my life. Denise <strong>was</strong> different. She asked me what I wanted to study. Nobody asked me that before!\r\n\r\nFor a year, she asked about my plans at every visit. Sometimes I changed the <mark class=\"extra\">subject</mark>, but she never pushed me. Finally, I <strong>told</strong> her I <mark class=\"extra\">signed up</mark> for two night classes, and she hugged me with my hair still wet.\r\n\r\nLast February, the salon closed. A <mark class=\"extra\">sign</mark> <strong>said</strong> Denise <strong>was</strong> sick. In April, another hairdresser <strong>told</strong> me she died. At the funeral, other women shared their stories. Denise helped one <mark class=\"extra\">quit a job</mark> she hated and another practice for interviews. That night, I <strong>told</strong> my husband the <mark class=\"extra\">truth</mark>: Denise <strong>knew</strong> the person I wanted to <mark class=\"extra\">become</mark>.\r\n\r\nSometimes the people we <strong>see</strong> for only one hour <strong>know</strong> us best.",
-    "Q1_MChoice1": "",
-    "A1_MChoice1": "",
-    "A2_MChoice1": "",
-    "A3_MChoice1": "",
-    "Q1_Correct": null,
-    "Q2_MChoice2": "",
-    "A1_MChoice2": "",
-    "A2_MChoice2": "",
-    "A3_MChoice2": "",
-    "Q2_correct": null,
-    "TF1": "",
-    "TF1_Answer": null,
-    "TF2_Question": "",
-    "TF2_Answer": null,
-    "TF3_Question": "",
-    "TF3_Answer": null,
-    "Difficulty": "",
-    "Attachment": null,
-    "Picture": "",
-    "Unit": null,
-    "Audio": null,
-    "skills_focus": "",
-    "Active": "",
-    "Vocabulary": ""
+    "Vocabulary": null
   },
   {
     "Título": "ra11_20",
     "Level": "A1",
     "Sublevel": "A1.1",
     "Titulo_visible": "Mr. Luis, My School Bus Driver",
-    "Texto_lectura": "Every morning, I take the school bus. The school bus driver is Mr. Luis. He is a kind man. He is sixty years old. He always says, \"Good morning, Sofia!\" Mr. Luis knows me. He knows I like the seat by the window. He asks, \"How is your English class?\" I say, \"It is good!\" He smiles. Today I am sad. I have a difficult test. I do not talk. Mr. Luis does not ask questions. He only smiles and plays my favorite song. I feel better. I think about other jobs. The baker makes bread. The teacher helps students. The nurse helps sick people. Every job is important. A school bus driver makes my morning happy.",
+    "Texto_lectura": "<strong>Every</strong> morning, I take the school bus. The <strong>school bus driver</strong> is Mr. Luis. He is a <mark class=\"extra\">kind</mark> man. He is <strong>sixty</strong> years old. He <strong>always</strong> says, \"Good morning, Sofia!\"\nMr. Luis knows me well. He knows I like the seat by the <mark class=\"extra\">window</mark>. He <strong>usually</strong> asks, \"<strong>How</strong> is your English class?\" I say, \"It is good!\" and he <mark class=\"extra\">smiles</mark>.\nToday is a bad morning. I <mark class=\"extra\">fight</mark> with my brother at home, and I also have a difficult test at school. I feel sad and I do not talk. Mr. Luis sees my face and does not ask questions. He only <mark class=\"extra\">smiles</mark> and plays my <strong>favorite</strong> song on the radio. <strong>Sometimes</strong> he plays songs for other kids too. We <strong>always</strong> make jokes. \"I will play this song for the guys <strong>who</strong> don't <strong>take a shower</strong>\" he says. I feel much better after a while.\nI think about other jobs. The <mark class=\"extra\">baker</mark> makes bread. The teacher helps students. The <mark class=\"extra\">nurse</mark> helps sick people. <strong>Every</strong> job is important, but my <strong>school bus driver</strong> <mark class=\"extra\">makes my morning</mark>.",
     "Q1_MChoice1": "Who is Mr. Luis?",
     "A1_MChoice1": "A school bus driver",
     "A2_MChoice1": "A teacher",
@@ -1821,19 +1790,19 @@
     "TF3_Answer": true,
     "Difficulty": "Introductory ●○○",
     "Attachment": null,
-    "Picture": "images/a1.1/unit5/mrluismyschoolbusdriver.jpg",
+    "Picture": "images/a1.1/unit6/mrluismyschoolbusdriver.jpg",
     "Unit": 6,
     "Audio": null,
     "skills_focus": "Content & Comprehension",
     "Active": "Yes",
-    "Vocabulary": "school bus driver (conductor de bus escolar):: a person who drives children to school | kind (amable):: nice to other people | window (ventana):: the glass part of a bus or house where you can see outside | smiles (sonríe):: shows happiness with the mouth | sad (triste):: not happy | difficult (difícil):: not easy | favorite (favorito):: the one you like the most | baker (panadero/a):: a person who makes bread | nurse (enfermero/a):: a person who helps sick people | important (importante):: very special or necessary |"
+    "Vocabulary": "kind (amable):: nice to other people | window (ventana):: the glass part of a bus or house where you can see outside | smiles (sonríe):: shows happiness with the mouth |  baker (panadero/a):: a person who makes bread | nurse (enfermero/a):: a person who helps sick people | make my morning (hace mi mañana):: something that turns your day happy and good  | fight (pelea):: to have an angry argument"
   },
   {
     "Título": "ra21_15",
     "Level": "A2",
     "Sublevel": "A2.1",
     "Titulo_visible": "Shopping in Guatemala and the U.S.",
-    "Texto_lectura": "n Guatemala, we <strong>have</strong> many kinds of places to <strong>buy</strong> food. Near my house, there <strong>is</strong> a small <mark class=\\\"extra\\\">corner store</mark>. It <strong>is</strong> small, but the owner <strong>knows</strong> me, and I can <strong>buy</strong> bread, eggs or a soda for a few quetzales. We also <strong>have</strong> <mark class=\\\"extra\\\">mini markets</mark>, which <strong>are</strong> bigger and open late. On Saturdays, my mother <strong>goes</strong> to the <mark class=\\\"extra\\\">market</mark>. It <strong>is</strong> <mark class=\\\"extra\\\">cheaper</mark> than the supermarket, and the fruits and vegetables <strong>are</strong> very <mark class=\\\"extra\\\">fresh</mark>. For a big shopping trip, we <strong>go</strong> to a supermarket like La Torre, La Despensa or Walmart.\\n\\nLast summer, I visited my cousin in the United States. Her supermarket <strong>was</strong> very different from mine. It <strong>was</strong> much bigger, and it looked like a giant <mark class=\\\"extra\\\">warehouse</mark>! The <mark class=\\\"extra\\\">parking lot</mark> <strong>was</strong> huge, and the shopping carts <strong>were</strong> enormous. People <strong>bought</strong> food for two weeks and <strong>put</strong> it in the car. Many people used self-checkout machines, so there <strong>was</strong> no <mark class=\\\"extra\\\">cashier</mark> to talk to.\\n\\nI like both ways of shopping. The American supermarket <strong>is</strong> more <mark class=\\\"extra\\\">convenient</mark>, but my neighborhood store <strong>is</strong> <mark class=\\\"extra\\\">friendlier</mark>.",
+    "Texto_lectura": "In Guatemala, we <strong>have</strong> many kinds of places to <strong>buy</strong> food. Near my house, there <strong>is</strong> a small <mark class=\\\"extra\\\">corner store</mark>. It <strong>is</strong> small, but the owner <strong>knows</strong> me, and I can <strong>buy</strong> bread, eggs or a soda for a few quetzales. We also <strong>have</strong> <mark class=\\\"extra\\\">mini markets</mark>, which <strong>are</strong> bigger and open late. On Saturdays, my mother <strong>goes</strong> to the <mark class=\\\"extra\\\">market</mark>. It <strong>is</strong> <mark class=\\\"extra\\\">cheaper</mark> than the supermarket, and the fruits and vegetables <strong>are</strong> very <mark class=\\\"extra\\\">fresh</mark>. For a big shopping trip, we <strong>go</strong> to a supermarket like La Torre, La Despensa or Walmart.\\n\\nLast summer, I visited my cousin in the United States. Her supermarket <strong>was</strong> very different from mine. It <strong>was</strong> much bigger, and it looked like a giant <mark class=\\\"extra\\\">warehouse</mark>! The <mark class=\\\"extra\\\">parking lot</mark> <strong>was</strong> huge, and the shopping carts <strong>were</strong> enormous. People <strong>bought</strong> food for two weeks and <strong>put</strong> it in the car. Many people used self-checkout machines, so there <strong>was</strong> no <mark class=\\\"extra\\\">cashier</mark> to talk to.\\n\\nI like both ways of shopping. The American supermarket <strong>is</strong> more <mark class=\\\"extra\\\">convenient</mark>, but my neighborhood store <strong>is</strong> <mark class=\\\"extra\\\">friendlier</mark>.",
     "Q1_MChoice1": "Why does the narrator's mother go to the market on Saturdays?",
     "A1_MChoice1": "Because it is open late.",
     "A2_MChoice1": "Because it has self-checkout machines.",
@@ -1920,5 +1889,129 @@
     "skills_focus": "Content & Comprehension",
     "Active": "Yes",
     "Vocabulary": "| shift (jornada, turno):: the time of day when you study or work \\| arrive (llegar):: to get to a place, like school or home \\| early (temprano):: before the normal time \\| late (tarde):: after the normal time \\| tired (cansado/a):: you need to rest or sleep \\| effort (esfuerzo):: hard work to do something \\| business (negocio):: a place where you sell things \\| purified water (agua purificada):: clean water you can drink \\| online (en línea):: on the internet \\| help (ayudar):: to do something for another person |"
+  },
+  {
+    "Título": "ra11_23",
+    "Level": "A1",
+    "Sublevel": "A1.1",
+    "Titulo_visible": "Strange Jobs, Part 1",
+    "Texto_lectura": "Some <mark class=\"extra\">jobs</mark> are very <mark class=\"extra\">strange</mark>. Let's meet four people with <mark class=\"extra\">strange</mark> <mark class=\"extra\">jobs</mark>!\\n\\n<strong>Li, the <mark class=\"extra\">panda keeper</mark></strong>\\nLi works in China. He works with giant pandas at a research center. He <mark class=\"extra\">feeds</mark> the pandas. He plays with them. He checks their <mark class=\"extra\">health</mark>. He works full time, and he loves his <mark class=\"extra\">job</mark>.\\n\\n<strong>Anna, the bicycle fisher</strong>\\nAnna lives in Amsterdam. Every year, thousands of bicycles fall into the <mark class=\"extra\">canals</mark>. Anna uses a <mark class=\"extra\">crane</mark> with special <mark class=\"extra\">hooks</mark>. She \"fishes\" the bicycles out of the water.\\n\\n<strong>Tom, the golf ball diver</strong>\\nTom <mark class=\"extra\">dives</mark> into lakes at golf courses. The water is dark, so he cannot see well. He finds thousands of <mark class=\"extra\">lost</mark> golf balls. Then he sells them.\\n\\n<strong>Sara, the <mark class=\"extra\">water slide</mark> <mark class=\"extra\">tester</mark></strong>\\nSara travels to water parks and hotels. She tries the slides. She checks the speed, the water and the safety. She also checks if the slide is fun!",
+    "Q1_MChoice1": "Where does Li work?",
+    "A1_MChoice1": "In Japan",
+    "A2_MChoice1": "In China",
+    "A3_MChoice1": "In Amsterdam",
+    "Q1_Correct": 2,
+    "Q2_MChoice2": "What does Tom do with the golf balls?",
+    "A1_MChoice2": "He sells them",
+    "A2_MChoice2": "He eats them",
+    "A3_MChoice2": "He throws them",
+    "Q2_correct": 1,
+    "TF1": "Li feeds and plays with the pandas.",
+    "TF1_Answer": true,
+    "TF2_Question": "Anna lives in China.",
+    "TF2_Answer": false,
+    "TF3_Question": "Sara checks the speed, the water and the safety of the slides.",
+    "TF3_Answer": true,
+    "Difficulty": "Introductory ●○○",
+    "Attachment": null,
+    "Picture": "images/a1.1/unit6/strangejobspart1.png",
+    "Unit": 6,
+    "Audio": null,
+    "skills_focus": "Content & Comprehension",
+    "Active": "Yes",
+    "Vocabulary": "strange (extraño, raro):: not normal or different | job (trabajo, empleo):: the work you do to earn money | panda keeper (cuidador de pandas):: a person who takes care of pandas | feed (alimentar):: to give food to an animal or person | health (salud):: how well your body is | canal (canal):: a long river made by people | crane (grúa):: a big machine that lifts heavy things | hook (gancho):: a curved metal tool to catch or hold things | dive (bucear, sumergirse):: to go under the water | lost (perdido):: you cannot find it | water slide (tobogán acuático):: a big slide with water | tester (probador):: a person who tries something to check it"
+  },
+  {
+    "Título": "ra11_24",
+    "Level": "A1",
+    "Sublevel": "A1.1",
+    "Titulo_visible": "Strange Jobs, Part 2",
+    "Texto_lectura": "Here are three more <mark class=\"extra\">strange</mark> <mark class=\"extra\">jobs</mark>!\\n\\n<strong>Ben, the pet food taster</strong>\\nBen <mark class=\"extra\">tastes</mark> food for dogs and cats. He checks the <mark class=\"extra\">taste</mark>, the <mark class=\"extra\">texture</mark> and the <mark class=\"extra\">smell</mark>. This is for <mark class=\"extra\">quality control</mark>. The food must be good for the pets!\\n\\n<strong>Kenji, the <mark class=\"extra\">passenger</mark> pusher</strong>\\nKenji works at a train station in Japan. At <mark class=\"extra\">rush hour</mark>, the trains are very full. Kenji <mark class=\"extra\">gently</mark> <mark class=\"extra\">pushes</mark> the <mark class=\"extra\">passengers</mark> into the train. Then the doors can close. In Japan, this job has a name: oshiya.\\n\\n<strong>Martin, the <mark class=\"extra\">smell</mark> evaluator</strong>\\nMartin <mark class=\"extra\">smells</mark> armpits, breath and feet. The people are <mark class=\"extra\">volunteers</mark>. Hechecks if <mark class=\"extra\">deodorants</mark>, <mark class=\"extra\">mouthwash</mark> and <mark class=\"extra\">hygiene</mark> products really work. It is a <mark class=\"extra\">strange</mark> job, but it is important!",
+    "Q1_MChoice1": "What does Ben taste?",
+    "A1_MChoice1": "Food for dogs and cats",
+    "A2_MChoice1": "Food for children",
+    "A3_MChoice1": "Food for birds",
+    "Q1_Correct": 1,
+    "Q2_MChoice2": "Why does Kenji push the passengers?",
+    "A1_MChoice2": "He is angry",
+    "A2_MChoice2": "So the doors can close",
+    "A3_MChoice2": "He wants to play",
+    "Q2_correct": 2,
+    "TF1": "Kenji works in China.",
+    "TF1_Answer": false,
+    "TF2_Question": "Ben checks the taste, texture and smell of pet food.",
+    "TF2_Answer": true,
+    "TF3_Question": "Maria smells products, not people.",
+    "TF3_Answer": false,
+    "Difficulty": "Introductory ●○○",
+    "Attachment": null,
+    "Picture": "images/a1.1/unit6/strangejobspart2.png",
+    "Unit": 6,
+    "Audio": null,
+    "skills_focus": "Content & Comprehension",
+    "Active": "Yes",
+    "Vocabulary": "taste (probar, catar, sabor):: to try food to know its flavor | texture (textura):: how food feels in your mouth | smell (oler, olor):: to use your nose, or the thing your nose notices | quality control (control de calidad):: checking that a product is good | rush hour (hora pico):: the time when many people travel | passenger (pasajero):: a person who travels in a train, bus or plane | gently (suavemente):: in a soft and careful way | push (empujar):: to move someone or something with your hands | volunteer (voluntario/a):: a person who helps without being paid | deodorant (desodorante):: a product that stops bad smell on your body | mouthwash (enjuague bucal):: a liquid you use to clean your mouth | hygiene (higiene):: keeping your body clean"
+  },
+  {
+    "Título": "ra11_25",
+    "Level": "A1",
+    "Sublevel": "A1.1",
+    "Titulo_visible": "Corn Is Our Year",
+    "Texto_lectura": "My name is Rosa. I am 15 years old. I live in a village in Huehuetenango. My family has a small field. We <mark class=\"extra\">plant</mark> a <mark class=\"extra\">milpa</mark>: corn, beans and ayote in the same field. We <mark class=\"extra\">plant</mark> in May or June, when the <mark class=\"extra\">rains</mark> start. My father makes holes in the ground. I put five or six corn <mark class=\"extra\">seeds</mark>, one bean <mark class=\"extra\">seed</mark> and one ayote <mark class=\"extra\">seed</mark> in each hole. Eight or ten days later, we <mark class=\"extra\">plant</mark> again where the <mark class=\"extra\">seeds</mark> did not grow.\\n\\nIn July and August, we clean the <mark class=\"extra\">weeds</mark> with a <mark class=\"extra\">hoe</mark>. The work is hard. Some years the <mark class=\"extra\">rain</mark> is late, and the <mark class=\"extra\">harvest</mark> is small. In August and September, we eat young corn, <mark class=\"extra\">elote</mark>. My mother makes <mark class=\"extra\">atol</mark> de <mark class=\"extra\">elote</mark> with milk, sugar and cinnamon.\\n\\nWe <mark class=\"extra\">harvest</mark> the dry corn from October to December. We dry the <mark class=\"extra\">ears</mark> in the sun. At night, my mother cooks the corn with <mark class=\"extra\">lime</mark> (cal). In the morning, I carry it to the <mark class=\"extra\">mill</mark> in a bucket. The <mark class=\"extra\">mill</mark> <mark class=\"extra\">grinds</mark> it into <mark class=\"extra\">masa</mark>. At home, my mother makes tortillas on the <mark class=\"extra\">comal</mark>.\\n\\nIn the countryside, people eat about 454 grams of corn every day. In the city, people eat about 102 grams. Every year, we <mark class=\"extra\">keep</mark> <mark class=\"extra\">seeds</mark> for the next year. My father chooses the best <mark class=\"extra\">ears</mark>: long <mark class=\"extra\">ears</mark> with big grains. We dry them and <mark class=\"extra\">keep</mark> them in a cool place. We do not eat these <mark class=\"extra\">seeds</mark>.",
+    "Q1_MChoice1": "When does Rosa's family plant?",
+    "A1_MChoice1": "In December",
+    "A2_MChoice1": "In May or June",
+    "A3_MChoice1": "In October",
+    "Q1_Correct": 2,
+    "Q2_MChoice2": "What does Rosa do at the mill?",
+    "A1_MChoice2": "She sells tortillas",
+    "A2_MChoice2": "She plays",
+    "A3_MChoice2": "She takes the cooked corn",
+    "Q2_correct": 3,
+    "TF1": "Rosa's family plants only corn.",
+    "TF1_Answer": false,
+    "TF2_Question": "They harvest dry corn from October to December.",
+    "TF2_Answer": true,
+    "TF3_Question": "People in the city eat more corn than people in the countryside.",
+    "TF3_Answer": false,
+    "Difficulty": "Progressive ●●○",
+    "Attachment": null,
+    "Picture": "images/a1.1/unit7/cornisouryear.png",
+    "Unit": 7,
+    "Audio": null,
+    "skills_focus": "Content & Comprehension",
+    "Active": "Yes",
+    "Vocabulary": "milpa (milpa):: a field where people plant corn, beans and squash together | plant (sembrar):: to put seeds in the ground | harvest (cosechar, cosecha):: to pick the crop when it is ready, or the crop itself | seed (semilla):: a small part of a plant that grows into a new plant | rain (lluvia):: water that falls from the clouds | weed (maleza, hierba mala):: a plant you do not want in your field | hoe (azadón):: a tool to work the ground | ear (mazorca):: the part of the corn plant with the grains | elote (elote):: young, soft corn | lime (cal):: a white powder used to cook corn | mill (molino):: a place that grinds corn | grind (moler):: to break something into powder or paste | masa (masa):: corn dough for tortillas | comal (comal):: a flat pan to cook tortillas | atol (atol):: a hot, thick corn drink | keep (guardar):: to save something for later"
+  },
+  {
+    "Título": "ra11_26",
+    "Level": "A1",
+    "Sublevel": "A1.1",
+    "Titulo_visible": "Family Across Borders",
+    "Texto_lectura": "My name is Daniela. I am 16 years old. I live in Guatemala City with my parents and my little brother. My family is in three places. My <mark class=\"extra\">grandparents</mark> and my <mark class=\"extra\">uncle</mark> live in San Marcos. My <strong>favorite aunt</strong>, Lucía, lives in Los Angeles with her husband and her children. My brother Marco lives in Houston.<br><br>We <strong>talk on the phone every Sunday</strong> and <strong>on every special celebration</strong>, like Christmas, birthdays and Mother's Day. Sometimes the connection is bad, but we always talk.<br><br>This month, Marco has a baby boy. <strong>I can't wait to meet my new nephew!</strong> I also have a <strong>second cousin</strong> in Chicago. Her name is Ana. We are the same age, but we only know each other from photos and video calls.<br><br>My <mark class=\"extra\">relatives</mark> in the United States <mark class=\"extra\">send</mark> us some money and a <mark class=\"extra\">package</mark> of <mark class=\"extra\">gifts</mark>. Last year, my aunt sent clothes, shoes and a small tablet. We send them beans, <mark class=\"extra\">typical</mark> <mark class=\"extra\">sweets</mark>, coffee and chocolate. My grandmother in San Marcos sends a <mark class=\"extra\">woven</mark> bag for the baby. In the USA, they can buy almost everything, but these things taste and feel like home.",
+    "Q1_MChoice1": "When does Daniela's family talk on the phone?",
+    "A1_MChoice1": "Every Sunday and on special celebrations",
+    "A2_MChoice1": "Only at Christmas",
+    "A3_MChoice1": "Every day",
+    "Q1_Correct": 1,
+    "Q2_MChoice2": "Who is Ana?",
+    "A1_MChoice2": "Daniela's sister",
+    "A2_MChoice2": "Daniela's second cousin",
+    "A3_MChoice2": "Daniela's aunt",
+    "Q2_correct": 2,
+    "TF1": "Daniela's grandparents live in Los Angeles.",
+    "TF1_Answer": false,
+    "TF2_Question": "Marco has a new baby boy.",
+    "TF2_Answer": true,
+    "TF3_Question": "Daniela knows her second cousin Ana very well.",
+    "TF3_Answer": false,
+    "Difficulty": "Progressive ●●○",
+    "Attachment": null,
+    "Picture": "images/a1.1/unit6/familyacrossborders.png",
+    "Unit": 6,
+    "Audio": null,
+    "skills_focus": "Content & Comprehension",
+    "Active": "Yes",
+    "Vocabulary": "nephew (sobrino):: your brother's or sister's son | second cousin (primo/a segundo/a):: the child of your parent's cousin | favorite (favorito/a):: the one you like the most | aunt (tía):: the sister of your mother or father | uncle (tío):: the brother of your mother or father | grandparents (abuelos):: the parents of your mother or father | celebration (celebración):: a special day or party | phone call (llamada telefónica):: when you talk with someone by phone | I can't wait (no puedo esperar):: you are very excited about something in the future | package (paquete, encomienda):: a box you send or receive by mail | gift (regalo):: something you give to someone | send (enviar):: to put something in the mail for another person | typical (típico):: very common or special in a country | sweets (dulces):: small candies or desserts | woven (tejido):: made with threads in a traditional way | relatives (familiares):: people in your family"
   }
 ]
